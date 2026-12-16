@@ -1,0 +1,6 @@
+; report all errors
+00: 2G05
+02 2107
+G0: 00
+FF: C000
+08: C000

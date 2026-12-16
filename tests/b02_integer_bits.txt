@@ -1,0 +1,17 @@
+; B | signed overflow, MOVE, OR, AND, XOR and right rotation
+00: 217F
+02: 2201
+04: 5312
+06: 4034
+08: 7542
+0A: 8654
+0C: 9756
+0E: A601
+10: F301
+12: F500
+14: F600
+16: F700
+18: 2280
+1A: 5822
+1C: F800
+1E: CFED

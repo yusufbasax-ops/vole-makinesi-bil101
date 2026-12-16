@@ -1,0 +1,8 @@
+; B | count down from three using -1 and compare against R0
+00: 2103
+02: 22FF
+04: F101
+06: 5112
+08: B10C
+0A: B004
+0C: C000

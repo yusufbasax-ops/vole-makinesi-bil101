@@ -1,0 +1,6 @@
+; restored cells are absent from final memory differences
+00: 2188
+02: 31F0
+04: 2100
+06: 31F0
+08: C000

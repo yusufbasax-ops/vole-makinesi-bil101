@@ -1,0 +1,100 @@
+[
+  {
+    "program": "tests/a01_memory.txt",
+    "expected": "expected/a01_memory.out",
+    "status": 0
+  },
+  {
+    "program": "tests/a02_self_modify.txt",
+    "expected": "expected/a02_self_modify.out",
+    "status": 0,
+    "args": [
+      "--start",
+      "20"
+    ]
+  },
+  {
+    "program": "tests/b01_loop.txt",
+    "expected": "expected/b01_loop.out",
+    "status": 0
+  },
+  {
+    "program": "tests/b02_integer_bits.txt",
+    "expected": "expected/b02_integer_bits.out",
+    "status": 0,
+    "traceIncludes": [
+      "INTEGER OVERFLOW"
+    ]
+  },
+  {
+    "program": "tests/c01_float_precision.txt",
+    "expected": "expected/c01_float_precision.out",
+    "status": 0
+  },
+  {
+    "program": "tests/c02_float_overflow.txt",
+    "expected": "expected/c02_float_overflow.out",
+    "status": 1
+  },
+  {
+    "program": "tests/edge01_step_limit.txt",
+    "expected": "expected/edge01_step_limit.out",
+    "status": 1
+  },
+  {
+    "program": "tests/edge02_wrap_fe.txt",
+    "expected": "expected/edge02_wrap_fe.out",
+    "status": 0,
+    "args": [
+      "--start",
+      "FE"
+    ]
+  },
+  {
+    "program": "tests/edge03_wrap_ff.txt",
+    "expected": "expected/edge03_wrap_ff.out",
+    "status": 0,
+    "args": [
+      "--start",
+      "FF"
+    ]
+  },
+  {
+    "program": "tests/edge05_invalid_opcode.txt",
+    "expected": "expected/edge05_invalid_opcode.out",
+    "status": 1
+  },
+  {
+    "program": "tests/edge06_invalid_output.txt",
+    "expected": "expected/edge06_invalid_output.out",
+    "status": 1
+  },
+  {
+    "program": "tests/edge07_restore_memory.txt",
+    "expected": "expected/edge07_restore_memory.out",
+    "status": 0
+  },
+  {
+    "program": "samples/sample1_add.txt",
+    "expected": "expected/sample1_add.out",
+    "status": 0,
+    "args": [
+      "--trace"
+    ]
+  },
+  {
+    "program": "samples/sample2_output.txt",
+    "expected": "expected/sample2_output.out",
+    "status": 0
+  },
+  {
+    "program": "samples/sample3_errors.txt",
+    "expected": "expected/sample3_errors.out",
+    "status": 1
+  },
+  {
+    "program": "tests/edge04_bad_records.txt",
+    "expected": "expected/edge04_bad_records.out",
+    "status": 1
+  }
+]

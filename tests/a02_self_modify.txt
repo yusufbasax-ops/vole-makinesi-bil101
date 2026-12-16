@@ -1,0 +1,8 @@
+; A | a direct store edits an instruction, an indirect store edits another
+20: 21C0
+22: 312A
+24: 2228
+26: E102
+28: B02A
+2A: 237F
+2C: F101

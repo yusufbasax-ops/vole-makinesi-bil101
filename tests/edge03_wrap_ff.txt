@@ -1,0 +1,4 @@
+; fetch across FF:00 with --start FF, then advance to 01
+00: 42
+01: C000
+FF: 21

@@ -1,0 +1,3 @@
+; fetch at FE, advance to 00
+00: C000
+FE: 2142

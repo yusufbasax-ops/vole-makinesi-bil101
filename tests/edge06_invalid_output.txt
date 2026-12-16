@@ -1,0 +1,3 @@
+; output mode 4 is unsupported
+00: F104
+02: C000

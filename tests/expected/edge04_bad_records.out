@@ -1,0 +1,6 @@
+LOAD ERRORS:
+  Line 2: invalid hex value '00: 2G05'
+  Line 3: missing ':' in '02 2107'
+  Line 4: invalid hex address 'G0: 00'
+  Line 5: value extends past address FF
+4 error(s) found. Program not run.

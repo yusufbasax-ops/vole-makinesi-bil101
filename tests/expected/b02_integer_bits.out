@@ -1,0 +1,11 @@
+OUTPUT:
+  -128
+  81
+  40
+  01
+  00
+FINAL STATE:
+  HALT at PC=1E after 16 steps
+  R0=00 R1=7F R2=80 R3=80 R4=80 R5=81 R6=40 R7=01
+  R8=00 R9=00 RA=00 RB=00 RC=00 RD=00 RE=00 RF=00
+  Changed memory: none

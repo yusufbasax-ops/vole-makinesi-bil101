@@ -1,1 +1,15 @@
+; A | direct and indirect load/store, four output modes
+00: 2290
+02: 1190
+04: F100
+06: F102
+08: F103
+0A: 32A0
+0C: 2391
+0E: D403
+10: E102
+12: F401
+14: C000
+90: 41
+91: F6
 
